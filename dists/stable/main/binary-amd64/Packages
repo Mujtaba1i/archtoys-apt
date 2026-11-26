@@ -1,0 +1,22 @@
+Package: archtoys
+Architecture: amd64
+Version: 0.9.0
+Priority: optional
+Section: graphics
+Maintainer: Mujtaba1i <Mujtaba1i@users.noreply.github.com>
+Installed-Size: 26872
+Depends: libc6 (>= 2.35), libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxrender1
+Recommends: xdg-desktop-portal, hicolor-icon-theme
+Suggests: tesseract-ocr
+Filename: pool/main/a/archtoys/archtoys_0.9.0_amd64.deb
+Size: 8897944
+MD5sum: ea70e1f9e9a62f23f0464ab67514794e
+SHA1: cefa820c0406dc2c59e8bed5e71e681ea46110b8
+SHA256: 3a8bcc9c67162190be7f229727951e9c33b744b29c46e1e7502b9c816e0a7445
+SHA512: e4a029aa2846e14e981fc70781f3c57234f717d4c73b09b9456cb1ca2f83534a6ac550e9b293a5e4379227302676eb08d626a5ba90d735f26eabfcdd5ef91698
+Homepage: https://github.com/Mujtaba1i/Archtoys
+Description: PowerToys-style tools for Linux: color picker, text extractor, screen ruler
+ Archtoys picks any pixel on your screen, shows it magnified, names it, and
+ copies it as HEX, RGB, HSL, HSV and more. It works on Wayland and X11 and is
+ inspired by the Color Picker in Microsoft PowerToys.
+

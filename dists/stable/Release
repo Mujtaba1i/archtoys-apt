@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 26 Nov 2026 19:06:40 +0000
+Description: Archtoys, PowerToys-style tools for Linux
+Label: Archtoys
+Origin: Archtoys
+Suite: stable
+MD5Sum:
+ 3a89c870b497457f701fda2b1ddd1f17             1146 main/binary-amd64/Packages
+ 2d888c192eb7866f0457be54e5f64b63              744 main/binary-amd64/Packages.gz
+SHA1:
+ e4c29a07985dcb4f6ae520afe1f9ec6bc1de1fd1             1146 main/binary-amd64/Packages
+ 5f300104060ece42319df422331ae5a826476901              744 main/binary-amd64/Packages.gz
+SHA256:
+ ae74b17b234974cce680434e6b3a51acb2ab1fe438efbf16bb587987d6ae40b3             1146 main/binary-amd64/Packages
+ d5beef14f35dc4f8453bdaf9925d81e513ad175ba276c2942f0794ce0b3f0c53              744 main/binary-amd64/Packages.gz
+SHA512:
+ cf0c587778b00c35a0a4662385c747bd90367bc2229d414f1f8e0c4b97af3414c994e22b457240abfbf19ae23ece44d4a13a9cef9e57875133ba4db5bcf7fc94             1146 main/binary-amd64/Packages
+ ce0a573f79432cc8e46381a4ada6a2a31d38c0879ccf401bfc6c47f5493e267e486ae7d64871afc6a079b5d041ea93405c2e13d502df29675dc2849f34fe750f              744 main/binary-amd64/Packages.gz
