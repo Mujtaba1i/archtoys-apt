@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 10 Dec 2026 17:58:25 +0000
+Date: Sat, 12 Dec 2026 08:53:06 +0000
 Description: Archtoys, PowerToys-style tools for Linux
 Label: Archtoys
 Origin: Archtoys
 Suite: stable
 MD5Sum:
- 41384dd6ef912c81ed6ac8d151dc43f3             3438 main/binary-amd64/Packages
- 43a4645eb8433f99361b38b73d9eaa74             1165 main/binary-amd64/Packages.gz
+ fc0201206e7f49aca6eeede08b5a106d             3438 main/binary-amd64/Packages
+ 7f21c91e4d5bb40cf4642b8895a337a2             1159 main/binary-amd64/Packages.gz
 SHA1:
- e83d664456a55bc777f259175a3f27231de0691e             3438 main/binary-amd64/Packages
- 061205c916484fdc7cc6c419abf91694164beed2             1165 main/binary-amd64/Packages.gz
+ e215b229c73abf2aa7945326dd945d1d666403c2             3438 main/binary-amd64/Packages
+ fb5c41b7363e7a63d5398cc88c1beed4fd998fd7             1159 main/binary-amd64/Packages.gz
 SHA256:
- 28d6576c8ea6845fc40c23f59081ee00978d0dcd8b695db2a68c9bc523457e26             3438 main/binary-amd64/Packages
- 76443eec4216e108bde14dfcfc7b051f5fadd43c16be0ed18b84e456770b5edd             1165 main/binary-amd64/Packages.gz
+ 4f23cc7b2ba8858a135459461a71ac2e102809c717344b04cf2f059d6f5e41e2             3438 main/binary-amd64/Packages
+ 4b7adfaafc48fad54d1fa162519f98a53706230eab9bb91b24d0b054b12dd6c6             1159 main/binary-amd64/Packages.gz
 SHA512:
- 98b8033bb4603ac8347b0b42c4eafad95dc620d40d2775797f8065c2869d13c9cb222476649530e9a0de156661558a6dcd79cf3e5655a348fcec65259b6299ff             3438 main/binary-amd64/Packages
- 823429f4f65f56543398baa4e62a96d40dff782a54824bcd377215e256e336abd1aa63f62fa947a785eb5b39c88638d7d22790f49074de7b6497bb8a8c3b1669             1165 main/binary-amd64/Packages.gz
+ 9c3e94147b30ca1412e7f371840f19f0b68b58f4350942789fa8aeed8a67c8df14c143318abb24fbea6fe8885d8d9c43dcd1d7d63383c2fc18d429455a31bb56             3438 main/binary-amd64/Packages
+ 25e615e1962712971396106c1ca76a2120c63e94684a2b53d6e439e94667ab4abd5d9dd93b819b416734454e0ffb3fbea3d8dab614e73f6ce6f8a660c7954589             1159 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRqyA6fvfmfC2asWRr0Ev1Ng0h1WgUCaxroQQAKCRD0Ev1Ng0h1
-WgucAP9TrFH07a/1qAErN3il+CmhQoiIi34EeBqNbRmThtaChQD9EngCh1h0FnhZ
-gYFJNmcy5e8RnrgPCNCAX1jWr513Ag0=
-=K7fn
+iHUEARYKAB0WIQRqyA6fvfmfC2asWRr0Ev1Ng0h1WgUCax0LcgAKCRD0Ev1Ng0h1
+WhMTAP0XzssErLIhNsiNINhBN+0dJcyWojAlWVgl1ITqiLmBFQD/Rk3/tjGcOMUJ
+aobYN5NvAQHQg146hW1lWSxCHzwgLAA=
+=+UXq
 -----END PGP SIGNATURE-----

@@ -1,27 +1,5 @@
 Package: archtoys
 Architecture: amd64
-Version: 0.9.4
-Priority: optional
-Section: graphics
-Maintainer: Mujtaba1i <Mujtaba1i@users.noreply.github.com>
-Installed-Size: 27171
-Depends: libc6 (>= 2.35), libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxrender1
-Recommends: xdg-desktop-portal, hicolor-icon-theme
-Suggests: tesseract-ocr
-Filename: pool/main/a/archtoys/archtoys_0.9.4_amd64.deb
-Size: 8997152
-MD5sum: 2c23f90b67beb96900b1c7a9209e69a9
-SHA1: 82fdf98a875e6250480c6d65ea47feae11c9c541
-SHA256: 68bf353656fc9ec3d73acfbd6eeb448fa73f0e220d35ef093e79037f96045800
-SHA512: ae81d37fea32dd0d1904b68dd3772978e7a05180c9735ddc3f9ff0e6588922e7166d9d1ae1dcebfb192172edffb6ff354d8899b5d5071766ea4ccff6ef5bc1a4
-Homepage: https://github.com/Mujtaba1i/Archtoys
-Description: PowerToys-style tools for Linux: color picker, text extractor, screen ruler
- Archtoys picks any pixel on your screen, shows it magnified, names it, and
- copies it as HEX, RGB, HSL, HSV and more. It works on Wayland and X11 and is
- inspired by the Color Picker in Microsoft PowerToys.
-
-Package: archtoys
-Architecture: amd64
 Version: 1.0.0
 Priority: optional
 Section: graphics
@@ -58,6 +36,28 @@ MD5sum: 09d29d14fd9e315994f79f9cff0ef72b
 SHA1: 5956a5937c3961464d2450be5356146881594148
 SHA256: 71d590d2d140d5672c48ae8b507c5d2803b0c5217fc5721d462a48db01527cca
 SHA512: 58018378be4f00f400c6f946e9a483ce0002bf780b8791dfdeaa47d0f15b4201ba527282fada3efcdd01d4b14f1aec3c5d3589464649312ae8b899a4a30e1742
+Homepage: https://github.com/Mujtaba1i/Archtoys
+Description: PowerToys-style tools for Linux: color picker, text extractor, screen ruler
+ Archtoys picks any pixel on your screen, shows it magnified, names it, and
+ copies it as HEX, RGB, HSL, HSV and more. It works on Wayland and X11 and is
+ inspired by the Color Picker in Microsoft PowerToys.
+
+Package: archtoys
+Architecture: amd64
+Version: 1.0.2
+Priority: optional
+Section: graphics
+Maintainer: Mujtaba1i <Mujtaba1i@users.noreply.github.com>
+Installed-Size: 30242
+Depends: libc6 (>= 2.35), libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxrender1
+Recommends: xdg-desktop-portal, hicolor-icon-theme
+Suggests: tesseract-ocr
+Filename: pool/main/a/archtoys/archtoys_1.0.2_amd64.deb
+Size: 9863768
+MD5sum: 6ecc107495a1a1bd515202d19ac38935
+SHA1: 92a5d9d0609c8f1c692c3b31915ff28c1cb3f6bc
+SHA256: 81c8879e8dc3c1ac5691612e8ad502ba8c3939a2f4f41617cbffa797bca3a1ab
+SHA512: 9a911287ddb4ec2b60ee5bc6b444d9802cc113f2d3aa6c27bfbd20f48827649defbd37d4533cdc21b6e282ccc0eb99df9e2131f28a3857535730d1be2360aed6
 Homepage: https://github.com/Mujtaba1i/Archtoys
 Description: PowerToys-style tools for Linux: color picker, text extractor, screen ruler
  Archtoys picks any pixel on your screen, shows it magnified, names it, and
