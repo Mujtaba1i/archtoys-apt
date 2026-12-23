@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 23 Dec 2026 14:54:07 +0000
+Date: Wed, 23 Dec 2026 18:03:36 +0000
 Description: Archtoys, PowerToys-style tools for Linux
 Label: Archtoys
 Origin: Archtoys
 Suite: stable
 MD5Sum:
- 033314198bd30f0476e0a3bf0ce9f962             3440 main/binary-amd64/Packages
- f51a2a0bc5818a81f60015d9d0a8c18e             1168 main/binary-amd64/Packages.gz
+ f7a57dacf721d45a4a13b4a9a959eab5             3441 main/binary-amd64/Packages
+ 695fb8d2c75d7f97f1039a2b4f48bdc4             1160 main/binary-amd64/Packages.gz
 SHA1:
- df7d4da5cff25c404d96af78aa27f5c594cf9191             3440 main/binary-amd64/Packages
- 4e696dbfe3167f98d458c1456b54ff0e15974578             1168 main/binary-amd64/Packages.gz
+ 19d8ac9762a623e527dd10c74009122c6ba6e757             3441 main/binary-amd64/Packages
+ e97a2bcfaf8c396e58993377cb788a460494a68b             1160 main/binary-amd64/Packages.gz
 SHA256:
- 878b842eb53a886cc81c298e387b93367f74b98fef60ed3ce279064454895c8a             3440 main/binary-amd64/Packages
- 5a332d581c760cbd3f9ad1aad636a8c6e409e2bfbc6cbe84eb68147d6d102dc8             1168 main/binary-amd64/Packages.gz
+ 38fa0504e87e22679773535b0290abb68d37b544691c5d91cbf48edad4c592c1             3441 main/binary-amd64/Packages
+ 93f60e54d60c5d4d79e4f9cea58ed6a01fe41b684fca0a7aefe43054ec4c720b             1160 main/binary-amd64/Packages.gz
 SHA512:
- 63214c75c6fe3a9d9959548504e549ffc80c3820f3f8795e82370b25cfe9f50c7a93e8f053eee816adc23889c8fe8b4de217c08d56a05d4ac78be5ca432af737             3440 main/binary-amd64/Packages
- ac0c96d9457a982dbbcba9151c13913af1b52b273905c0a210c9e7ae452d1c9e2ef62d3f9a42d3bc4c852ebbfdfae8687eb367924e6da94e802d3a6df9d6d92d             1168 main/binary-amd64/Packages.gz
+ 1561e305c4b1e642fac0dc41ee06a2761042af3af85e655730036f659e95b38c63e31bb92c98db473cd88c37925945a97e32b568aa8385aeb25923c17f72d75b             3441 main/binary-amd64/Packages
+ edc8428d1a88ea1ae1a6bc03453a65dbf19b0fb676be604ac6d5ca335d447969c0a0be3afec548dcf5de0acb40462b601bda191959e67a4e629dc2f824ba32ef             1160 main/binary-amd64/Packages.gz
