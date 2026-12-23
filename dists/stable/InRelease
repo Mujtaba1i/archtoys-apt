@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 23 Dec 2026 14:40:22 +0000
+Date: Wed, 23 Dec 2026 14:54:07 +0000
 Description: Archtoys, PowerToys-style tools for Linux
 Label: Archtoys
 Origin: Archtoys
@@ -23,8 +23,8 @@ SHA512:
  ac0c96d9457a982dbbcba9151c13913af1b52b273905c0a210c9e7ae452d1c9e2ef62d3f9a42d3bc4c852ebbfdfae8687eb367924e6da94e802d3a6df9d6d92d             1168 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRqyA6fvfmfC2asWRr0Ev1Ng0h1WgUCayvdVgAKCRD0Ev1Ng0h1
-Wg6CAQDahR4WHN0MukZQeXbk1mfqHQ6RF6ykiTf7oLQ5TLZeewD+OENRld6M3iHj
-E4ul2FCb0dURFw5QLNAFaOlFITqcswc=
-=XAwt
+iHUEARYKAB0WIQRqyA6fvfmfC2asWRr0Ev1Ng0h1WgUCayvgjwAKCRD0Ev1Ng0h1
+Wv/OAP9jpaZGUTwIwyEO1BFG3eA+M9K3pSbFA8wfuLNIyHGJPQD/ZHT72IvAsfJz
+Rd4lHo0PNp9VraLO05A/p9nf3p15mgc=
+=PYfJ
 -----END PGP SIGNATURE-----
